@@ -9,6 +9,7 @@
 
 - [원인](https://github.com/GDSC-CUK-2nd-Spring/Spring-Concurrency-Issue/wiki/문제-상황#원인)
 
+## 상황 설정
 
 ## 해결 방법
 1. Synchronized 키워드
