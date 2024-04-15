@@ -10,11 +10,13 @@
 - [원인](https://github.com/GDSC-CUK-2nd-Spring/Spring-Concurrency-Issue/wiki/문제-상황#원인)
 
 
-
-
-
 ## 해결 방법
-
+1. Synchronized 키워드
+2. Database Lock
+   - 1-1 비관적락 (Pessimisitc Lock)
+   - 1-2 낙관적락 (Optimistic Lock)
+   - 1-3 네임드 락 (Named Lock)
+3. Redis
 
 
 
