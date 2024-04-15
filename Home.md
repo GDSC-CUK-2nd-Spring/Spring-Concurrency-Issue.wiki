@@ -3,11 +3,11 @@
 - [기본 용어](https://github.com/GDSC-CUK-2nd-Spring/Spring-Concurrency-Issue/wiki/기본-용어)
 
 ##  문제 상황
-- [동시성 문제](https://github.com/GDSC-CUK-2nd-Spring/Spring-Concurrency-Issue/wiki/문제-상황#동시성-문제)
+- [동시성 문제](https://github.com/GDSC-CUK-2nd-Spring/Spring-Concurrency-Issue/wiki/문제-상황#동시성-문제)
 
-- [예시](https://github.com/GDSC-CUK-2nd-Spring/Spring-Concurrency-Issue/wiki/문제-상황#예시)
+- [예시](https://github.com/GDSC-CUK-2nd-Spring/Spring-Concurrency-Issue/wiki/문제-상황#예시)
 
-- [원인](https://github.com/GDSC-CUK-2nd-Spring/Spring-Concurrency-Issue/wiki/문제-상황#원인)
+- [원인](https://github.com/GDSC-CUK-2nd-Spring/Spring-Concurrency-Issue/wiki/문제-상황#원인)
 
 
 
