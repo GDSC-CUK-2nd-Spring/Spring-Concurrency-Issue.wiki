@@ -14,10 +14,12 @@
 ## 해결 방법
 1. Synchronized 키워드
 2. Database Lock
-   - 1-1 비관적락 (Pessimisitc Lock)
-   - 1-2 낙관적락 (Optimistic Lock)
-   - 1-3 네임드 락 (Named Lock)
+   - 2-1 비관적락(Pessimisitc Lock)
+   - 2-2 낙관적락(Optimistic Lock)
+   - 2-3 네임드락(Named Lock)
 3. Redis
+  - 3-1 Lettuce
+  - 3-2 Redisson
 
 
 
